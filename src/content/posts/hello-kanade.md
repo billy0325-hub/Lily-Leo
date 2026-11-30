@@ -1,5 +1,5 @@
 ---
-title: 你好，Kanade：给热爱一个安放的地方(Test)
+title: You'll never be alone
 description: 终于，给自己的文字搭了一个小窝。从一行代码到一个完整的博客，记录这个小站的诞生，也记录新的开始。
 date: 2026-09-18
 category: 开发笔记
