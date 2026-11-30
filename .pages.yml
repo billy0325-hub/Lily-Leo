@@ -1,0 +1,41 @@
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: src/content/posts
+    filename: "{primary}.md"
+    view:
+      primary: title
+      fields: [title, date, category]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Short description
+        type: text
+        required: true
+      - name: date
+        label: Publication date
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: string
+        required: true
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: cover
+        label: Kanade cover preset
+        type: string
+        default: astro
+      - name: featured
+        label: Pin this post
+        type: boolean
+        default: false
+      - name: body
+        label: Post content
+        type: rich-text
