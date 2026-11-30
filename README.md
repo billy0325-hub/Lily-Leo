@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kanade · 奏
+# Lily  ·  Leo
 
 一个记录热爱与日常的个人博客。
 
