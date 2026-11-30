@@ -2,7 +2,8 @@
 title: You'll never be alone
 description: Published in Amazon
 date: 2026-09-18
-category: Notes
+category: notes
+
 tags:
   - Astro
   - 博客
