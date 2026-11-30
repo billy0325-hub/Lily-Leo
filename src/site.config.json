@@ -26,7 +26,8 @@
     "avatar": "/images/sudoria.jpg",
     "github": "https://github.com/sudoriaa"
   },
-  "hero": { "image": "/images/hero.webp" },
+ "hero": { "image": "/images/home-banner.jpg" },
+
   "navigation": [
     { "label": "nav.home", "icon": "icon-[bx--bxs-home-circle]", "url": "/" },
     {
