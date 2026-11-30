@@ -1,13 +1,15 @@
 ---
-title: "你好，Kanade：给热爱一个安放的地方"
-description: "终于，给自己的文字搭了一个小窝。从一行代码到一个完整的博客，记录这个小站的诞生，也记录新的开始。"
+title: 你好，Kanade：给热爱一个安放的地方(Test)
+description: 终于，给自己的文字搭了一个小窝。从一行代码到一个完整的博客，记录这个小站的诞生，也记录新的开始。
 date: 2026-09-18
-category: "开发笔记"
-tags: ["Astro", "博客", "折腾记录"]
-cover: "astro"
+category: 开发笔记
+tags:
+  - Astro
+  - 博客
+  - 折腾记录
+cover: astro
 featured: true
 ---
-
 > 这里是 Kanade 的第一篇示例文章。愿每一次记录，都能在未来的某一天与你重逢。
 
 ## 为什么还要写博客
